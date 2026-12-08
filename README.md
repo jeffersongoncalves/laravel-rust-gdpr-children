@@ -18,7 +18,7 @@ Rust port of [jeffersongoncalves/laravel-gdpr-children](https://github.com/jeffe
 
 ```toml
 [dependencies]
-laravel-rust-gdpr-children = "0.1"
+jeffersongoncalves-laravel-rust-gdpr-children = "0.1"
 ```
 
 ```rust
